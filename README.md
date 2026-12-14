@@ -14,7 +14,11 @@ SkyFlick is a 60-second arcade game built for a line of fans at a Cloud9 booth. 
 
 At the end the player gets a score, a rank title, a skill breakdown (average and best reaction in ms, flick accuracy and best streak, time on target), and how they compare with everyone else who played today. Then they tap their initials onto the board.
 
-![Attract screen](docs/screenshots/attract.png)
+| Attract screen | Flick stage (soak-test bot playing) |
+|---|---|
+| ![Attract](docs/screenshots/attract.png) | ![Flick](docs/screenshots/flick.png) |
+| **Initials pad (mouse/touch only)** | **Second-monitor live leaderboard** |
+| ![Initials](docs/screenshots/initials.png) | ![Leaderboard](docs/screenshots/leaderboard.png) |
 
 ## Why it works at a booth
 
