@@ -1,0 +1,15 @@
+{
+  "name": "skyflick",
+  "version": "1.0.0",
+  "description": "Booth-ready 60-second aim & reaction mini game with a fair daily-seed offline leaderboard (Cloud9 x JetBrains Hackathon 2026, Category 3).",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test \"test/*.test.js\"",
+    "start": "python3 -m http.server 8080"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,7 @@
+node_modules/
+.DS_Store
+*.log
+# never commit hackathon data (GRID license)
+*.zst
+*.jsonl
+stl-hackathon-2026-grid-starter/

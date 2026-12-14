@@ -1,0 +1,31 @@
+:root { --sky: #0b2a4a; --sky2: #12477a; --ice: #e8f6ff; --accent: #3fb6ff; --gold: #ffd166; --warn: #ff6b6b; }
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: var(--sky); color: var(--ice); font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+body.game { overflow: hidden; touch-action: none; user-select: none; -webkit-user-select: none; }
+#game { display: block; width: 100vw; height: 100vh; cursor: crosshair; }
+.staff { position: fixed; inset: 10% 15%; background: rgba(5, 20, 38, 0.96); border: 2px solid var(--accent); border-radius: 16px; padding: 24px 32px; z-index: 10; overflow: auto; }
+.staff h2 { margin-top: 0; }
+.staff .row { display: flex; gap: 12px; flex-wrap: wrap; margin: 14px 0; }
+.staff button, .staff .button, .board button { font: inherit; padding: 10px 16px; border-radius: 10px; border: 1px solid var(--accent); background: var(--sky2); color: var(--ice); cursor: pointer; text-decoration: none; }
+.staff .warn { border-color: var(--warn); }
+.hint { opacity: 0.75; font-size: 14px; }
+body.board { display: flex; flex-direction: column; min-height: 100vh; background: radial-gradient(circle at 30% 0%, #1d6fb8 0%, var(--sky) 60%); padding: 2vh 3vw; }
+.board header h1 { font-size: 5vh; margin: 0; letter-spacing: 0.08em; }
+.board header h1 span { color: var(--accent); font-size: 3vh; margin-left: 1vw; }
+.board header p { margin: 0.5vh 0 2vh; opacity: 0.8; font-size: 2vh; }
+.board main { flex: 1; display: grid; grid-template-columns: 2fr 1fr; gap: 3vw; }
+.board ol { list-style: none; padding: 0; margin: 0; counter-reset: r; }
+.today li { counter-increment: r; display: grid; grid-template-columns: 6vh 1fr auto; align-items: center; font-size: 4.2vh; padding: 0.9vh 1.5vw; margin-bottom: 0.8vh; border-radius: 1.2vh; background: rgba(255, 255, 255, 0.06); }
+.today li::before { content: counter(r); color: var(--accent); font-weight: 800; }
+.today li:nth-child(1) { background: rgba(255, 209, 102, 0.2); }
+.today li:nth-child(1)::before { color: var(--gold); }
+.today li .score { font-variant-numeric: tabular-nums; font-weight: 700; }
+.today li .initials { font-weight: 800; letter-spacing: 0.15em; }
+.today li.fresh { animation: pop 1.2s ease-out 3; outline: 3px solid var(--gold); }
+@keyframes pop { 0% { transform: scale(1.04); } 100% { transform: scale(1); } }
+.card { background: rgba(255, 255, 255, 0.07); border-radius: 1.2vh; padding: 1.2vh 1.2vw; margin-bottom: 1.5vh; }
+.card h3 { margin: 0; font-size: 1.9vh; opacity: 0.8; text-transform: uppercase; letter-spacing: 0.1em; }
+.card p { margin: 0.4vh 0 0; font-size: 3.4vh; font-weight: 700; }
+.alltime li { font-size: 2.4vh; display: flex; justify-content: space-between; padding: 0.3vh 0; }
+#empty { font-size: 3vh; opacity: 0.8; }
+.board footer { margin-top: 2vh; font-size: 2.2vh; opacity: 0.9; display: flex; justify-content: space-between; align-items: center; }

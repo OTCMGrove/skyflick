@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+  <meta name="theme-color" content="#0b2a4a">
+  <meta name="description" content="SkyFlick: a 60-second, booth-ready aim and reaction game with a fair daily-seed offline leaderboard.">
+  <title>SkyFlick — booth-ready aim &amp; reaction game</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="game">
+  <canvas id="game" aria-label="SkyFlick game. Click or tap anywhere to play."></canvas>
+  <div id="staff" class="staff" hidden>
+    <h2>Booth staff panel</h2>
+    <p class="hint">Toggle with Ctrl+Shift+S. Scores live only in this browser, offline.</p>
+    <div class="row">
+      <button data-act="board">Open leaderboard window</button>
+      <button data-act="fullscreen">Fullscreen</button>
+      <button data-act="sound">Sound: on</button>
+    </div>
+    <div class="row">
+      <button data-act="csv">Export scores (CSV)</button>
+      <button data-act="clear-day" class="warn">Clear today's board</button>
+      <button data-act="clear-all" class="warn">Clear everything</button>
+    </div>
+    <div class="row">
+      <a class="button" href="index.html?soak=1">Start soak test (bot plays, scores not saved)</a>
+      <button data-act="close">Close</button>
+    </div>
+    <p id="staff-stats" class="hint"></p>
+  </div>
+  <script type="module" src="src/ui/main.js"></script>
+</body>
+</html>

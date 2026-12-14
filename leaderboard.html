@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b2a4a">
+  <title>SkyFlick — Live Leaderboard</title>
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="board">
+  <header>
+    <h1>SKYFLICK <span>TODAY'S TOP 10</span></h1>
+    <p id="day"></p>
+  </header>
+  <main>
+    <section class="today"><ol id="today"></ol><p id="empty" hidden>No scores yet today. Be the first on the board!</p></section>
+    <aside>
+      <div class="card"><h3>Players today</h3><p id="players">0</p></div>
+      <div class="card"><h3>Fastest reaction</h3><p id="fastest">–</p></div>
+      <div class="card"><h3>Best accuracy</h3><p id="accuracy">–</p></div>
+      <div class="card"><h3>Longest streak</h3><p id="streak">–</p></div>
+      <div class="card alltime"><h3>All-time top 5</h3><ol id="alltime"></ol></div>
+    </aside>
+  </main>
+  <footer>Same pattern for everyone today. 60 seconds. Can you top the board? <button id="fs">Fullscreen</button></footer>
+  <script type="module" src="src/ui/board-view.js"></script>
+</body>
+</html>
